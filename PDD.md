@@ -2,15 +2,15 @@ Welcome to the Software-Engineering wiki!
 
 # Vision:
 The "WalletBookBnB" is a kind of online book sharing system which prioritize the book reader's choice,aspiration and capability towards knowledge world.This system helps the readers to get books according to their choice at free of cost unlike any other paid system.The system also provides a good environment to be engaged with other user to increase the system potential.Apart from having the facility, anyone can also contribute to the system.Thus,it balances both in a great manner.
-# Contents:
-Contents include in the system are-
-Sign Up & Login:
+## Contents:
+Main Contents include in the system are-
+## Sign Up & Login:
 User can sign up and log in the system. 
-Search & Borrow:	
+## Search & Borrow:	
 User can search and borrow books from the system as per their requirement 
- Add and Review:
+##  Add and Review:
 User can also contribute and review books that they finished reading.
-Checking Ratio points and Having Notifications:
+## Checking Ratio points and Having Notifications:
 User can have ratio points after performing addition operation and they can also receive notifications about the latest features provided by the system
 
 # Implementation Plan:
