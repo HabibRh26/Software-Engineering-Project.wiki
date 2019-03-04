@@ -5,7 +5,7 @@ The "WalletBookBnB" is a kind of online book sharing system which prioritize the
 # Contents:
 Contents include in the system are-
 ## Sign Up & Login:
-User have sign up and login options available 
+User can sign up and log in the system. 
 ## Search & Borrow:
 User can search and borrow books from the system as per their requirement 
 ## Add and Review:
