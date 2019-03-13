@@ -1,3 +1,5 @@
+### UI of notifications
+![notification](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/notiWallet.png)
 ### User Profile UI
 ![profile](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/profile2.png)
 ### navigation drawer UI
