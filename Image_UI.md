@@ -1,3 +1,5 @@
+### UI of confirming of book to borrow
+![borrow_confirmation](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/borrow_conf.png)
 ### UI of information of book
 ![bookInfo](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/bookInfoUI.png)
 ### UI of notifications
