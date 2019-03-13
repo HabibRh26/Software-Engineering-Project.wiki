@@ -1,3 +1,5 @@
+### UI of information of book
+![bookInfo](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/bookInfoUI.png)
 ### UI of notifications
 ![notification](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/notiWallet.png)
 ### User Profile UI
