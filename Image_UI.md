@@ -1,3 +1,5 @@
+###UI for Help Function
+![Help Function](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/Help%20Centre.png)
 ### settings UI
 ![settingsUI](https://github.com/HabibRh26/Software-Engineering/blob/master/image_UI/settings_ui.png)
 ### search UI
